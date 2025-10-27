@@ -60,7 +60,7 @@
                     </select>
                 </div>
             </div>
-            <button type="submit" @click="UpdateUnit" class="btn btn-primary">Add Unit</button>
+            <button type="submit" @click="UpdateUnit" class="btn btn-primary">Update Unit</button>
         </div>
         </form>
     </div>
@@ -105,7 +105,6 @@
                 .catch(e => console.log(e));
             },
             UpdateUnit() {
-                alert('UpdateUnit called');
                 const id = this.$route.params.id;
 
                 // update

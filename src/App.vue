@@ -15,13 +15,13 @@
                   <!-- Navigation -->
                   <ul class="nav flex-column">
                       <li class="nav-item">
-                        <router-link v-if="uid" :to="'/dashboard/'" class="nav-link active">
+                        <router-link :to="'/dashboard/'" class="nav-link active">
                           <i class="fas fa-tachometer-alt"></i> Dashboard
                         </router-link>
 
                       </li>
                       <li class="nav-item">
-                        <router-link v-if="uid" :to="'/unit_list/'" class="nav-link">
+                        <router-link :to="'/unit_list/'" class="nav-link">
                           <i class="fas fa-home"></i> All Unit
                         </router-link>
                       </li>
